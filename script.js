@@ -23,19 +23,25 @@ library[0].info();
 function displayBooks(array){
     array.forEach(book => {
         let displayedBook = document.createElement('div');
+        let bookContent = document.createElement('div');
         displayedBook.classList.add('book');
+        bookContent.classList.add('book-content');
         let title = document.createElement('h2');
         let author = document.createElement('h3');
         let pages = document.createElement('p');
-        let status = document.createElement('p');
+        let status = document.createElement('button');
+        let deleteButton = document.createElement('button');
         title.textContent = book.title;
         author.textContent = book.author;
         pages.textContent = `Pages: ${book.pages}`;
         status.textContent = `${book.read ? 'have read' : `have not read`}`
-        displayedBook.appendChild(title);
-        displayedBook.appendChild(author);
-        displayedBook.appendChild(pages);
+        deleteButton.textContent = "x";
+        bookContent.appendChild(title);
+        bookContent.appendChild(author);
+        bookContent.appendChild(pages);
+        displayedBook.appendChild(bookContent);
         displayedBook.appendChild(status);
+        displayedBook.appendChild(deleteButton);
         bookContainer.appendChild(displayedBook);
     });
 }
