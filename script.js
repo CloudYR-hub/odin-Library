@@ -1,5 +1,8 @@
 const library = [];
 const colors = ['#2438C9', '#0F6B4F', '#F5C636', '#F3B6CE', '#F0694A'];
+const addButton = document.getElementById('add-button');
+const modal = document.querySelector('.modal');
+const closeButton = document.querySelector('.close');
 let bookContainer = document.querySelector('.book-container')
 function Book(id, title,author,pages, read){
     if(!new.target){
@@ -79,4 +82,15 @@ function displayBooks(array){
         })
     });
 }
+addButton.addEventListener('click', () =>{
+    modal.style.display = 'block';
+})
+closeButton.addEventListener('click', () =>{
+    modal.style.display = "none";
+})
+window.addEventListener('click', (e) =>{
+    if(e.target === modal){
+        modal.style.display = 'none';
+    }
+})
 displayBooks(library);
