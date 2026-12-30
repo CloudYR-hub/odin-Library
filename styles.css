@@ -37,8 +37,6 @@ body{
     height: 300px;
     position: relative;
     border-radius: 15px;
-    background-color: rgb(31, 109, 245);
-    color:white;
     font-size: medium;
 }
 .book-content h2{
