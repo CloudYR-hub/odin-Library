@@ -69,6 +69,14 @@ function displayBooks(array){
             status.classList.toggle('dark-mode');
             status.textContent = `${book.read ? 'have read' : `have not read`}`;
         })
+        deleteButton.addEventListener('click', () =>{
+            displayedBook.remove();
+            const index = array.indexOf(book);
+            if(index > -1){
+                array.splice(index,1);
+                
+            }
+        })
     });
 }
 displayBooks(library);
