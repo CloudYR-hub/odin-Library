@@ -31,6 +31,8 @@ function displayBooks(array){
         let pages = document.createElement('p');
         let status = document.createElement('button');
         let deleteButton = document.createElement('button');
+        status.classList.add('status-button');
+        deleteButton.classList.add('delete-button')
         title.textContent = book.title;
         author.textContent = book.author;
         pages.textContent = `Pages: ${book.pages}`;
