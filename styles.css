@@ -70,12 +70,15 @@ body{
     border: 1px;
     border-radius: 28px;
     font-family: 'Arimo', "Open Sans", sans-serif;
-    padding: 15px 90px;
+    padding: 15px 75px;
     margin-right: 5px;
     border: 1px solid black;
+    background-color: white;
+    font-size: 15px;
+}
+.dark-mode{
     background-color: black;
     color:white;
-    font-size: 15px;
 }
 .delete-button{
     border-radius: 50%;

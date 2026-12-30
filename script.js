@@ -18,7 +18,7 @@ function addBookToLibrary(newId, newTitle, newAuthor, newPages, newRead){
     const newBook = new Book(newId, newTitle, newAuthor, newPages, newRead);
     library.push(newBook);
 }
-addBookToLibrary(crypto.randomUUID(), "The Hobbit", "J.R.R Tolkien", 295, true);
+addBookToLibrary(crypto.randomUUID(), "The Hobbit", "J.R.R Tolkien", 295, false);
 library[0].info();
 function displayBooks(array){
     array.forEach(book => {
@@ -45,6 +45,11 @@ function displayBooks(array){
         displayedBook.appendChild(status);
         displayedBook.appendChild(deleteButton);
         bookContainer.appendChild(displayedBook);
+        status.addEventListener('click', () =>{
+            book.read = !book.read;
+            status.classList.toggle('dark-mode');
+            status.textContent = `${book.read ? 'have read' : `have not read`}`;
+        })
     });
 }
 displayBooks(library);
